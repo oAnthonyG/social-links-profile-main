@@ -1,18 +1,70 @@
-# React + Vite
+# Frontend Mentor - Social links profile solution
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a solution to the [Social links profile challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/social-links-profile-UG32l9m6dQ). Frontend Mentor challenges help you improve your coding skills by building realistic projects. 
 
-Currently, two official plugins are available:
+## Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### The challenge
 
-## React Compiler
+Users should be able to:
+- See hover and focus states for all interactive elements on the page
+- View a responsive layout that adapts to different screen sizes.
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+### Screenshot
 
-Note: This will impact Vite dev & build performances.
+![Preview](./preview.jpg)
 
-## Expanding the ESLint configuration
+### Links
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Solution URL: [https://github.com/oAnthonyG/social-links-profile-main](https://github.com/oAnthonyG/social-links-profile-main)
+- Live Site URL: [https://social-links-profile-main-mocha-ten.vercel.app/](https://social-links-profile-main-mocha-ten.vercel.app)
+
+## My process
+
+### Built with
+
+- **Semantic HTML5** - Use of `article`, `nav`, and `ul` for better accessibility.
+- **CSS Custom Properties** - Centralized management of colors and typography in `:root`.
+- **Flexbox** - Card alignment and centering.
+- **Mobile-first workflow** - Design conceived primarily for smaller screens.
+- **React (Vite)** - Data componentization and management.
+
+### What I learned
+
+In this project, I focused on transforming a static design into a dynamic and scalable component. I learned how to structure data into objects and use the `.map()` method to avoid code repetition (DRY principle).
+
+I practiced **Props Destructuring**, which made communication between components much cleaner:
+
+```jsx
+function ProfileCard({ user }) {
+  return (
+    <article>
+       <h1>{user.nome}</h1>
+       {/* Passing dynamic data to the child component */}
+       <SocialLinks socialLinks={user.socialLinks} />
+    </article>
+  )
+}
+```
+
+In CSS, I used smart selectors to keep the HTML clean, without excessive classes:
+
+```css
+/* Selecting the first paragraph without needing an extra class. */
+.profile-card-header-info p:first-of-type {
+  color: var(--Color-active);
+  font-weight: bold;
+}
+```
+
+### Continued development
+
+I intend to continue focusing on:
+1. **State Management:** Practicing `useState` in components with complex interactions.
+2. **Accessibility:** Deepening my knowledge of ARIA attributes and color contrast.
+
+
+## Author
+
+- Frontend Mentor - [@oAnthonyG](https://www.frontendmentor.io/profile/oAnthonyG)
+- GitHub - [oAnthonyG](https://github.com/oAnthonyG)
