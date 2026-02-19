@@ -1,0 +1,65 @@
+article {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  height: 100vh;
+}
+
+.profile-card {
+  max-width: var(--w-max-mobile);
+  border-radius: 8px;
+  padding: 2rem 2rem 1.5rem 2rem;
+  background-color: var(--Grey800);
+}
+
+img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+.profile-card-header-info h1 {
+  margin: 0;
+}
+
+.profile-card-header-info p {
+  padding: 0;
+  margin-top: 0;
+  margin-bottom: 2rem;
+}
+
+.profile-card-header-info p:first-of-type {
+  color: var(--Color-active);
+
+}
+
+.social-links-list {
+  display: flex;
+  flex-direction: column;
+  padding-left: 0;
+}
+
+.social-links-list li {
+  list-style: none;
+  margin-bottom: 1rem;
+
+}
+
+.social-links-list a {
+  display: inline-block;
+  text-decoration: none;
+  width: 100%;
+  padding: 0.6rem;
+  border-radius: 8px;
+  color: var(--White);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  background-color: var(--Grey700);
+}
+
+.social-links-list a:hover {
+  color: var(--Grey800);
+  background-color: var(--Color-active);
+
+
+}
